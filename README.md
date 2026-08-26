@@ -64,8 +64,8 @@ Sokkary-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/MohamedMamdouhSayed/Sokkary-AI.git
-cd Sokkary-AI
+git clone https://github.com/Ai-Hackathon-Team/sokkary_rag.git
+cd sokkary_rag
 ```
 
 ### 2. Set up the RAG pipeline & backend
@@ -149,8 +149,12 @@ Contributions, issue reports, and suggestions are welcome. Feel free to open an 
 
 ## 📄 License
 
-No license has been specified yet for this repository. Please contact the maintainer before reuse or redistribution.
+Licensed under the [Apache License 2.0](LICENSE).
 
-## 👤 Author
+## 👥 Authors
 
-**Mohamed Mamdouh Sayed** — [GitHub](https://github.com/MohamedMamdouhSayed)
+- **Mohamed Mamdouh Sayed**
+- **George Essam Saber**
+- **Tasbeeh Ahmed Sedik**
+- **Mariam Mostafa Ahmed**
+- **Caroline Raayat Shawqy**
